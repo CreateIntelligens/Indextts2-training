@@ -50,3 +50,11 @@ d) 若模型或模型衍生品具备生成内容功能，您须确保其输出�
 8. 协议版本更新
 我方可发布新版 AI模型使用许可协议。新版仅适用于发布后新产生的使用行为，若您已按旧版获取模型，新版协议并无溯及力，但鼓励您主动更新。
 
+uv run tools/preprocess_data.py \
+    --manifest /mnt/data/split_dataset_converted/train.jsonl \
+    --output-dir processed_data \
+    --language zh \
+    --tokenizer checkpoints/bpe.model \
+    --val-ratio 0.05 \
+    --batch-size 4 \
+    --workers 4

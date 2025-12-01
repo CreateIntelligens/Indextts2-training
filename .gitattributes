@@ -13,3 +13,4 @@ examples/voice_10.wav filter=lfs diff=lfs merge=lfs -text
 examples/voice_12.wav filter=lfs diff=lfs merge=lfs -text
 examples/voice_07.wav filter=lfs diff=lfs merge=lfs -text
 examples/voice_11.wav filter=lfs diff=lfs merge=lfs -text
+flash_attn-2.8.3+cu12torch2.8cxx11abiFALSE-cp310-cp310-linux_x86_64.whl filter=lfs diff=lfs merge=lfs -text

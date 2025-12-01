@@ -30,10 +30,14 @@ desktop.ini
 !/checkpoints/*.yaml
 /outputs/
 *processed_data/
+*processed_data_3gpu/
 DeepSpeed/
 *datasets/
 hf_cache/
 *_dataset/
 *trained_ckpts*
 prompts/
+/logs/*
+!/logs/.gitkeep
 *.whl
+!flash_attn-2.8.3+cu12torch2.8cxx11abiFALSE-cp310-cp310-linux_x86_64.whl

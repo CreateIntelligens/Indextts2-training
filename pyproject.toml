@@ -60,7 +60,7 @@ dependencies = [
   "tqdm>=4.67.1",
   "transformers==4.52.1",
   # Use "wetext" on Windows/Mac, otherwise "WeTextProcessing" on Linux.
-  "triton-windows<3.5",
+  "triton-windows<3.5; sys_platform == 'win32'",
   "wetext>=0.0.9; sys_platform != 'linux'",
   "WeTextProcessing; sys_platform == 'linux'",
 ]
@@ -117,7 +117,7 @@ torchaudio = [
 torchvision = [
   { index = "pytorch-cuda", marker = "sys_platform == 'linux' or sys_platform == 'win32'", extra = "cu128" },
 ]
-flash-attn = { path = "flash_attn-2.8.3+cu128torch2.8.0cxx11abiFALSE-cp310-cp310-win_amd64.whl" }
+flash-attn = { path = "flash_attn-2.8.3+cu12torch2.8cxx11abiFALSE-cp310-cp310-linux_x86_64.whl" }
 
 
 [[tool.uv.index]]
